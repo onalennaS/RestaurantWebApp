@@ -1,13 +1,14 @@
 {% extends "base.html" %}
 
-{% block title %}Contact Us - Ona's Kitchen{% endblock %}
+{% block title %}Contact — Mama's Kitchen{% endblock %}
 
 {% block content %}
 <!-- Contact Header -->
 <section class="page-header">
     <div class="container">
-        <h1>Get in Touch</h1>
-        <p>We'd love to hear from you. Reach out for reservations, inquiries, or feedback.</p>
+        <p class="section-kicker">The desk</p>
+        <h1>Write to the kitchen</h1>
+        <p>Reservations, Sunday lunch, and anything the stove should know before you arrive.</p>
     </div>
 </section>
 
@@ -24,9 +25,9 @@
                         </div>
                         <div class="contact-details">
                             <h3>Visit Us</h3>
-                            <p>123 Culinary Street<br>
-                            Sandton, Johannesburg<br>
-                            Gauteng, 2146</p>
+                            <p>14 7th Street<br>
+                            Melville, Johannesburg<br>
+                            Gauteng, 2109</p>
                             <a href="https://maps.google.com" class="btn btn-outline btn-small" target="_blank">
                                 <i class="fas fa-directions"></i> Get Directions
                             </a>
@@ -39,9 +40,9 @@
                         </div>
                         <div class="contact-details">
                             <h3>Call Us</h3>
-                            <p><strong>Reservations:</strong><br>+27 123 456 789</p>
-                            <p><strong>General Inquiries:</strong><br>+27 123 456 790</p>
-                            <p class="hours-text">Daily: 4:00 PM - 10:00 PM</p>
+                            <p><strong>Reservations:</strong><br>+27 11 482 4410</p>
+                            <p><strong>Sunday lunch:</strong><br>+27 11 482 4411</p>
+                            <p class="hours-text">Tuesday to Sunday, from 11:00 AM</p>
                         </div>
                     </div>
 
@@ -51,9 +52,9 @@
                         </div>
                         <div class="contact-details">
                             <h3>Email Us</h3>
-                            <p><strong>General:</strong><br>hello@onaskitchen.co.za</p>
-                            <p><strong>Events:</strong><br>events@onaskitchen.co.za</p>
-                            <p><strong>Catering:</strong><br>catering@onaskitchen.co.za</p>
+                            <p><strong>Reservations:</strong><br>reservations@mamaskitchen.co.za</p>
+                            <p><strong>Sunday lunch:</strong><br>lunch@mamaskitchen.co.za</p>
+                            <p><strong>Kitchen:</strong><br>kitchen@mamaskitchen.co.za</p>
                         </div>
                     </div>
 
@@ -65,16 +66,20 @@
                             <h3>Opening Hours</h3>
                             <div class="hours-detailed">
                                 <div class="hours-row">
-                                    <span>Monday - Thursday</span>
-                                    <span>5:00 PM - 10:00 PM</span>
+                                    <span>Monday</span>
+                                    <span>Closed</span>
+                                </div>
+                                <div class="hours-row">
+                                    <span>Tuesday - Thursday</span>
+                                    <span>12:00 PM - 9:30 PM</span>
                                 </div>
                                 <div class="hours-row">
                                     <span>Friday - Saturday</span>
-                                    <span>5:00 PM - 11:00 PM</span>
+                                    <span>12:00 PM - 10:30 PM</span>
                                 </div>
                                 <div class="hours-row">
-                                    <span>Sunday</span>
-                                    <span>4:00 PM - 9:00 PM</span>
+                                    <span>Sunday lunch</span>
+                                    <span>11:00 AM - 4:00 PM</span>
                                 </div>
                             </div>
                         </div>
@@ -88,7 +93,7 @@
                     <h2>Send Us a Message</h2>
                     <p>Have a question or special request? We're here to help!</p>
                     
-                    <form class="contact-form" id="contactForm">
+                    <form class="contact-form" id="contactForm" method="POST">
                         <div class="form-row">
                             <div class="form-group">
                                 <label for="firstName">First Name *</label>
@@ -157,8 +162,8 @@
                 <img src="https://images.unsplash.com/photo-1524661135-423995f22d0b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" alt="Restaurant location map" class="map-image">
                 <div class="map-overlay">
                     <div class="map-info">
-                        <h3>Ona's Kitchen</h3>
-                        <p>123 Culinary Street, Sandton</p>
+                        <h3>Mama's Kitchen</h3>
+                        <p>14 7th Street, Melville</p>
                         <a href="https://maps.google.com" class="btn btn-primary" target="_blank">
                             <i class="fas fa-map-marker-alt"></i>
                             Open in Maps
@@ -176,7 +181,7 @@
         <h2 class="section-title">Frequently Asked Questions</h2>
         <div class="faq-container">
             <div class="faq-item">
-                <div class="faq-question" onclick="toggleFAQ(this)">
+                <div class="faq-question" >
                     <h4>Do you accommodate dietary restrictions?</h4>
                     <i class="fas fa-chevron-down"></i>
                 </div>
@@ -186,7 +191,7 @@
             </div>
 
             <div class="faq-item">
-                <div class="faq-question" onclick="toggleFAQ(this)">
+                <div class="faq-question" >
                     <h4>Is there parking available?</h4>
                     <i class="fas fa-chevron-down"></i>
                 </div>
@@ -196,17 +201,17 @@
             </div>
 
             <div class="faq-item">
-                <div class="faq-question" onclick="toggleFAQ(this)">
-                    <h4>Can I host a private event at Ona's Kitchen?</h4>
+                <div class="faq-question" >
+                    <h4>Can I book a long table for Sunday?</h4>
                     <i class="fas fa-chevron-down"></i>
                 </div>
                 <div class="faq-answer">
-                    <p>Yes! We have a private dining room that can accommodate up to 20 guests. For larger events, we can arrange exclusive use of our main dining area. Contact us at events@onaskitchen.co.za for more details.</p>
+                    <p>Sunday lunch can take a long table of up to 16. For a larger sitting, write to lunch@mamaskitchen.co.za with the date and headcount.</p>
                 </div>
             </div>
 
             <div class="faq-item">
-                <div class="faq-question" onclick="toggleFAQ(this)">
+                <div class="faq-question" >
                     <h4>Do you offer takeaway or delivery?</h4>
                     <i class="fas fa-chevron-down"></i>
                 </div>
@@ -216,7 +221,7 @@
             </div>
 
             <div class="faq-item">
-                <div class="faq-question" onclick="toggleFAQ(this)">
+                <div class="faq-question" >
                     <h4>What's your cancellation policy?</h4>
                     <i class="fas fa-chevron-down"></i>
                 </div>
@@ -226,7 +231,7 @@
             </div>
 
             <div class="faq-item">
-                <div class="faq-question" onclick="toggleFAQ(this)">
+                <div class="faq-question" >
                     <h4>Do you have a dress code?</h4>
                     <i class="fas fa-chevron-down"></i>
                 </div>

@@ -1,103 +1,252 @@
 {% extends "base.html" %}
 
-{% block title %}Ona's Kitchen - Authentic Flavors & Fine Dining{% endblock %}
+{% block title %}Mama's Kitchen {% endblock %}
+{% block body_class %}page-home{% endblock %}
+
+{% block intro %}
+<div class="intro" id="intro" aria-hidden="true">
+    
+    <p class="intro-name">Mama's Kitchen</p>
+</div>
+{% endblock %}
 
 {% block content %}
-<!-- Hero Section -->
 <section class="hero">
-    <div class="hero-content">
-        <div class="hero-text">
-            <h1 class="hero-title">Welcome to Ona's Kitchen</h1>
-            <p class="hero-subtitle">Where culinary artistry meets authentic flavors</p>
-            <p class="hero-description">Experience a journey through taste with our carefully crafted dishes, made from the finest ingredients and served with passion.</p>
-            <div class="hero-buttons">
-                <a href="/menu" class="btn btn-primary">Explore Menu</a>
-                <a href="/booking" class="btn btn-secondary">Book Table</a>
+    <div class="hero-layout">
+        <div class="hero-copy">
+            <p class="eyebrow hero-rise" style="--d: 0.15s">Lunch and dinner</p>
+            <h1 class="hero-title">
+                <span class="line"><span style="--d: 0.28s">The pot is on.</span></span>
+                <span class="script-line" style="--d: 0.55s">Pull up a chair.</span>
+            </h1>
+            <p class="hero-description hero-rise" style="--d: 0.75s">Slow oxtail, peri-peri chicken, bobotie, and a malva pudding that still arrives warm. Mama's Kitchen is a proper dining room for the food people ask for by name.</p>
+            <div class="hero-buttons hero-rise" style="--d: 0.9s">
+                <a href="{{ url_for('booking') }}" class="btn btn-primary">Book a table</a>
+                <a href="{{ url_for('menu') }}" class="btn btn-ghost">See the menu</a>
             </div>
+            <dl class="hero-stats hero-rise" style="--d: 1.05s">
+                <div>
+                    <dt>First seating</dt>
+                    <dd>12:00</dd>
+                </div>
+                <div>
+                    <dt>Oxtail on the stove</dt>
+                    <dd><span data-count="8">0</span> hrs</dd>
+                </div>
+                <div>
+                    <dt>Seats in the room</dt>
+                    <dd><span data-count="86">0</span></dd>
+                </div>
+            </dl>
         </div>
-        <div class="hero-image">
-            <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Elegant restaurant interior" class="fade-in">
+
+        <div class="hero-stage" id="heroStage">
+            <div class="plate-float">
+                <div class="hero-plate">
+                    <img src="https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?auto=format&fit=crop&w=1200&q=80" alt="A dark bowl of braised meat and greens, the kind of plate Mama's Kitchen sends out">
+                </div>
+            </div>
+            <span class="float-chip chip-a">From the pass</span>
+            <span class="float-chip chip-b">Sunday lunch</span>
+            <span class="float-chip chip-c">Pap &amp; gravy</span>
+            <span class="orbit orbit-a" aria-hidden="true"></span>
+            <span class="orbit orbit-b" aria-hidden="true"></span>
+        </div>
+    </div>
+    <a class="scroll-cue" href="#story" aria-label="Scroll to the kitchen story">
+        <span>The kitchen</span>
+        <i class="fas fa-arrow-down"></i>
+    </a>
+</section>
+
+<div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+        <span>Slow oxtail</span><span>Peri-peri chicken</span><span>Bobotie</span><span>Chakalaka</span><span>Malva pudding</span><span>Sunday lunch</span>
+        <span>Slow oxtail</span><span>Peri-peri chicken</span><span>Bobotie</span><span>Chakalaka</span><span>Malva pudding</span><span>Sunday lunch</span>
+    </div>
+</div>
+
+<section class="story" id="story">
+    <div class="container story-grid">
+        <div class="story-media" data-reveal>
+            <img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=1200&q=80" alt="Hands working at a kitchen counter">
+            <p class="story-caption">The lunch service, just before the room fills.</p>
+        </div>
+        <div class="story-copy">
+            <p class="section-kicker section-kicker-left" data-reveal>The house</p>
+            <h2 class="section-title section-title-left" data-reveal>Food with a history, served in a room that knows how to host.</h2>
+            <p data-reveal>Mama's Kitchen started as a family table and grew into a dining room on 7th Street. The menu is short on purpose. If a pot needs eight hours, it gets eight hours. If a table needs the evening, we do not hover.</p>
+            <p data-reveal>Lunch runs through the week. Sunday is the long sitting: oxtail, yellow rice, greens, and pudding. Book it the way you would book any other meal worth leaving the house for.</p>
+            <a href="{{ url_for('menu') }}" class="text-link" data-reveal>Read the menu</a>
         </div>
     </div>
 </section>
 
-<!-- Features Section -->
-<section class="features">
+<section class="pot-board">
+    <div class="container pot-layout">
+        <div class="pot-visual" data-reveal>
+            <div class="pot-plate">
+                <img src="https://images.unsplash.com/photo-1547592166-23ac45744acd?auto=format&fit=crop&w=1000&q=80" alt="A bowl of slow-cooked stew">
+            </div>
+        </div>
+        <div class="pot-list">
+            <p class="section-kicker section-kicker-left" data-reveal>From the market to the pot</p>
+            <h2 class="script-heading" data-reveal>What the stove is doing today</h2>
+            <ul class="dish-list">
+                <li data-reveal style="--d: 0.05s">
+                    <span class="dish-name">Slow oxtail, pap, spinach</span>
+                    <span class="dish-rule"></span>
+                    <span class="dish-price">R195</span>
+                </li>
+                <li data-reveal style="--d: 0.12s">
+                    <span class="dish-name">Peri-peri half chicken</span>
+                    <span class="dish-rule"></span>
+                    <span class="dish-price">R165</span>
+                </li>
+                <li data-reveal style="--d: 0.19s">
+                    <span class="dish-name">Bobotie, yellow rice</span>
+                    <span class="dish-rule"></span>
+                    <span class="dish-price">R155</span>
+                </li>
+                <li data-reveal style="--d: 0.26s">
+                    <span class="dish-name">Malva pudding, custard</span>
+                    <span class="dish-rule"></span>
+                    <span class="dish-price">R70</span>
+                </li>
+            </ul>
+            <a href="{{ url_for('menu') }}" class="btn btn-primary" data-reveal>Full menu</a>
+        </div>
+    </div>
+</section>
+
+<section class="shared">
     <div class="container">
-        <h2 class="section-title">Why Choose Ona's Kitchen?</h2>
-        <div class="features-grid">
-            <div class="feature-card">
-                <div class="feature-icon">
-                    <i class="fas fa-utensils"></i>
+        <p class="section-kicker" data-reveal>For the table</p>
+        <h2 class="script-heading script-heading-center" data-reveal>Passed around, not rushed.</h2>
+        <div class="shared-grid">
+            <article class="shared-card" data-reveal>
+                <div class="shared-plate">
+                    <img src="https://images.unsplash.com/photo-1598103442097-8b74394b95c6?auto=format&fit=crop&w=900&q=80" alt="Roast chicken with herbs">
                 </div>
-                <h3>Authentic Cuisine</h3>
-                <p>Traditional recipes passed down through generations, prepared with modern culinary techniques.</p>
-            </div>
-            <div class="feature-card">
-                <div class="feature-icon">
-                    <i class="fas fa-leaf"></i>
+                <h3>Peri-peri chicken</h3>
+                <p>Half a bird, chips, and a salad that can take the heat. The one the table fights over.</p>
+            </article>
+            <article class="shared-card" data-reveal style="--d: 0.15s">
+                <div class="shared-plate">
+                    <img src="https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?auto=format&fit=crop&w=900&q=80" alt="Grilled fish with lemon">
                 </div>
-                <h3>Fresh Ingredients</h3>
-                <p>We source the finest local ingredients daily to ensure every dish bursts with natural flavors.</p>
-            </div>
-            <div class="feature-card">
-                <div class="feature-icon">
-                    <i class="fas fa-heart"></i>
-                </div>
-                <h3>Made with Love</h3>
-                <p>Every dish is prepared with passion and attention to detail by our experienced chefs.</p>
-            </div>
-            <div class="feature-card">
-                <div class="feature-icon">
-                    <i class="fas fa-wine-glass"></i>
-                </div>
-                <h3>Curated Experience</h3>
-                <p>From ambiance to service, every aspect is designed to create memorable dining moments.</p>
-            </div>
+                <h3>Line fish, chakalaka</h3>
+                <p>Grilled, finished with lemon, and served with sweet potato. Light enough for lunch, serious enough for dinner.</p>
+            </article>
         </div>
     </div>
 </section>
 
-<!-- Gallery Section -->
+<section class="features" id="experience">
+    <div class="container">
+        <p class="section-kicker" data-reveal>Why people come back</p>
+        <h2 class="section-title" data-reveal>A dining room with a point of view</h2>
+        <div class="features-grid">
+            <article class="feature-card" data-reveal style="--d: 0.05s">
+                <div class="feature-icon"><i class="fas fa-fire"></i></div>
+                <h3>The long braise</h3>
+                <p>Oxtail goes on before the room opens. Nothing on the card is finished in a hurry so it can be photographed.</p>
+            </article>
+            <article class="feature-card" data-reveal style="--d: 0.15s">
+                <div class="feature-icon"><i class="fas fa-utensils"></i></div>
+                <h3>A short menu</h3>
+                <p>Starters, a handful of mains, two puddings, and the pot of the day. If it is written up, we can cook it well.</p>
+            </article>
+            <article class="feature-card" data-reveal style="--d: 0.25s">
+                <div class="feature-icon"><i class="fas fa-users"></i></div>
+                <h3>Sunday lunch</h3>
+                <p>One sitting, family style if you want it. Book the long table and tell us who does not eat what.</p>
+            </article>
+            <article class="feature-card" data-reveal style="--d: 0.35s">
+                <div class="feature-icon"><i class="fas fa-concierge-bell"></i></div>
+                <h3>A room that hosts</h3>
+                <p>Eighty-six seats, linen on the table, and staff who know the menu without making a speech about it.</p>
+            </article>
+        </div>
+    </div>
+</section>
+
+<section class="signatures">
+    <div class="container">
+        <div class="section-head">
+            <div>
+                <p class="section-kicker section-kicker-left" data-reveal>From the pass</p>
+                <h2 class="section-title section-title-left" data-reveal>Plates people ask for by name</h2>
+            </div>
+            <a href="{{ url_for('menu') }}" class="text-link" data-reveal>Full menu</a>
+        </div>
+        <div class="signature-grid">
+            <a href="{{ url_for('menu') }}" class="signature-card" data-reveal style="--d: 0.05s">
+                <div class="signature-image">
+                    <img src="https://images.unsplash.com/photo-1547592166-23ac45744acd?auto=format&fit=crop&w=900&q=80" alt="Slow-braised oxtail in a bowl">
+                </div>
+                <div class="signature-copy">
+                    <span class="price">R195</span>
+                    <h3>Slow oxtail</h3>
+                    <p>Eight hours, pap, and spinach. The reason the Sunday book fills.</p>
+                </div>
+            </a>
+            <a href="{{ url_for('menu') }}" class="signature-card" data-reveal style="--d: 0.15s">
+                <div class="signature-image">
+                    <img src="https://images.unsplash.com/photo-1598103442097-8b74394b95c6?auto=format&fit=crop&w=900&q=80" alt="Peri-peri roast chicken">
+                </div>
+                <div class="signature-copy">
+                    <span class="price">R165</span>
+                    <h3>Peri-peri chicken</h3>
+                    <p>Half chicken, chips, and a sharp slaw. Ask for the sauce on the side if you must.</p>
+                </div>
+            </a>
+            <a href="{{ url_for('menu') }}" class="signature-card" data-reveal style="--d: 0.25s">
+                <div class="signature-image">
+                    <img src="https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?auto=format&fit=crop&w=900&q=80" alt="A bowl of spiced rice and stew">
+                </div>
+                <div class="signature-copy">
+                    <span class="price">R155</span>
+                    <h3>Bobotie</h3>
+                    <p>Spiced mince, egg custard, yellow rice, and the chutney we make in-house.</p>
+                </div>
+            </a>
+        </div>
+    </div>
+</section>
+
 <section class="gallery">
     <div class="container">
-        <h2 class="section-title">Culinary Gallery</h2>
+        <p class="section-kicker" data-reveal>The floor</p>
+        <h2 class="section-title" data-reveal>Linen, low light, and the pass</h2>
         <div class="gallery-grid">
-            <div class="gallery-item">
-                <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ca4b?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Gourmet dish" class="gallery-img">
-                <div class="gallery-overlay">
-                    <h4>Signature Dishes</h4>
-                </div>
+            <div class="gallery-item gallery-item-wide" data-reveal>
+                <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1200&q=80" alt="A dining room set for service" class="gallery-img">
+                <div class="gallery-overlay"><h4>The room</h4></div>
             </div>
-            <div class="gallery-item">
-                <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Fresh ingredients" class="gallery-img">
-                <div class="gallery-overlay">
-                    <h4>Fresh Ingredients</h4>
-                </div>
+            <div class="gallery-item" data-reveal style="--d: 0.1s">
+                <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=800&q=80" alt="A plated main course" class="gallery-img">
+                <div class="gallery-overlay"><h4>The pass</h4></div>
             </div>
-            <div class="gallery-item">
-                <img src="https://images.unsplash.com/photo-1586511925558-a4c6376fe65f?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Desserts" class="gallery-img">
-                <div class="gallery-overlay">
-                    <h4>Artisan Desserts</h4>
-                </div>
+            <div class="gallery-item" data-reveal style="--d: 0.18s">
+                <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=800&q=80" alt="A warm pudding dessert" class="gallery-img">
+                <div class="gallery-overlay"><h4>Malva</h4></div>
             </div>
-            <div class="gallery-item">
-                <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Wine selection" class="gallery-img">
-                <div class="gallery-overlay">
-                    <h4>Wine Selection</h4>
-                </div>
+            <div class="gallery-item" data-reveal style="--d: 0.26s">
+                <img src="https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?auto=format&fit=crop&w=800&q=80" alt="Wine poured at the table" class="gallery-img">
+                <div class="gallery-overlay"><h4>The glass</h4></div>
             </div>
         </div>
     </div>
 </section>
 
-<!-- Call to Action -->
 <section class="cta">
     <div class="container">
-        <div class="cta-content">
-            <h2>Ready for an Unforgettable Experience?</h2>
-            <p>Join us at Ona's Kitchen and discover why we're Johannesburg's favorite dining destination.</p>
-            <a href="/booking" class="btn btn-primary btn-large">Reserve Your Table</a>
+        <div class="cta-content" data-reveal>
+            <p class="section-kicker">This Sunday</p>
+            <h2>The long table goes first.</h2>
+            <p>Tell us the time, the headcount, and anything the kitchen should know. We confirm by email the same day.</p>
+            <a href="{{ url_for('booking') }}" class="btn btn-primary btn-large">Hold a table</a>
         </div>
     </div>
 </section>

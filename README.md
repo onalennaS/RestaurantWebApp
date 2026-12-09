@@ -1,28 +1,32 @@
-# Restaurant Web App 🍽️
+# Mama's Kitchen
 
-A modern restaurant web application built with **Flask**. This app showcases an elegant user experience for browsing the menu, booking a table, and contacting the restaurant.
-
----
-
-## 🌐 Features
-
-- 🏠 **Home Page** — Elegant landing with hero image and welcome text  
-- 📜 **Menu Page** — Dynamic menu display with item names and prices  
-- 📆 **Booking Page** — Form for reserving a table (name, guests, date)  
-- 📞 **Contact Page** — Restaurant contact information with styled visuals  
-- 🎨 **Modern Theme** — Uses black, white, and gold color scheme with CSS Grid  
-- ⚡ **Interactive Elements** — JavaScript enhances UX (e.g. booking confirmation alert)
+A dining-room website built with **Flask**. Portfolio piece for a Melville restaurant: a short South African menu, table bookings, and a contact desk. The brand is Mama's Kitchen — a proper room, with the pot on and the tables booked.
 
 ---
 
-## 🛠️ Tech Stack
+## Features
 
-- **Frontend**: HTML, CSS (custom), JavaScript  
-- **Backend**: Python Flask  
-- **Templating**: Jinja2  
-- **Image Assets**: Local images (stored in `static/images/`)  
+- **Home** — Cinematic landing with a floating plate, a short opening sequence, and scroll reveals
+- **Menu** — Filterable card: starters, mains, puddings, and drinks
+- **Reservations** — Table request with date, time, and headcount
+- **Contact** — Address, hours, and a note to the kitchen
+- **Motion** — Plate float, orbiting accents, counters, and section reveals. Reduced motion is respected
 
 ---
 
+## Tech stack
 
+- **Frontend**: HTML, CSS, JavaScript
+- **Backend**: Python Flask
+- **Templating**: Jinja2
+- **Photography**: Unsplash
 
+---
+
+## Run it
+
+```bash
+python app.py
+```
+
+Then open http://127.0.0.1:5000

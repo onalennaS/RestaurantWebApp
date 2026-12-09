@@ -9,25 +9,25 @@ def home():
 
 @app.route('/menu')
 def menu():
-    menu_items = [
-        {"name": "Pizza", "price": "R80"},
-        {"name": "Burger", "price": "R60"},
-        {"name": "Pasta", "price": "R90"}
-    ]
-    return render_template('menu.html', menu=menu_items)
+    return render_template('menu.html')
 
 @app.route('/booking', methods=['GET', 'POST'])
 def booking():
     if request.method == 'POST':
-        name = request.form['name']
-        guests = request.form['guests']
-        date = request.form['date']
-        flash(f'Thank you {name}, your booking for {guests} guests on {date} is confirmed!')
+        name = request.form.get('name', '').strip()
+        guests = request.form.get('guests', '').strip()
+        date = request.form.get('date', '').strip()
+        time = request.form.get('time', '').strip()
+        flash(f'Thank you {name}. Your table for {guests} on {date} at {time} is requested. We will confirm by email.')
         return redirect(url_for('booking'))
     return render_template('booking.html')
 
-@app.route('/contact')
+@app.route('/contact', methods=['GET', 'POST'])
 def contact():
+    if request.method == 'POST':
+        name = request.form.get('firstName', 'there').strip() or 'there'
+        flash(f'Thank you {name}. Your note is with the team, and we will reply shortly.')
+        return redirect(url_for('contact'))
     return render_template('contact.html')
 
 if __name__ == '__main__':

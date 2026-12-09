@@ -1,20 +1,18 @@
 {% extends "base.html" %}
 
-{% block title %}Our Menu - Ona's Kitchen{% endblock %}
+{% block title %}The Menu — Mama's Kitchen{% endblock %}
 
 {% block content %}
-<!-- Menu Header -->
 <section class="page-header">
     <div class="container">
-        <h1>Our Menu</h1>
-        <p>A culinary journey through authentic flavors and modern cuisine</p>
+        <p class="section-kicker">Lunch and dinner</p>
+        <h1>The menu</h1>
+        <p>A short card. The pots that take time, the plates people already know, and a pudding that closes the table.</p>
     </div>
 </section>
 
-<!-- Menu Categories -->
 <section class="menu-section">
     <div class="container">
-        <!-- Category Filter -->
         <div class="menu-filter">
             <button class="filter-btn active" data-category="all">All Items</button>
             <button class="filter-btn" data-category="starters">Starters</button>
@@ -23,20 +21,18 @@
             <button class="filter-btn" data-category="drinks">Beverages</button>
         </div>
 
-        <!-- Menu Items -->
         <div class="menu-grid">
-            <!-- Starters -->
             <div class="menu-item" data-category="starters">
                 <div class="menu-item-image">
-                    <img src="https://images.unsplash.com/photo-1541014741259-de529411b96a?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Crispy Calamari">
+                    <img src="https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?auto=format&fit=crop&w=800&q=80" alt="Vetkoek with spiced mince">
                 </div>
                 <div class="menu-item-content">
-                    <h3>Crispy Calamari</h3>
-                    <p>Fresh squid rings, lightly battered and served with spicy aioli</p>
+                    <h3>Vetkoek and mince</h3>
+                    <p>Fried dough, spiced beef mince, and a spoon of peach chutney made in the kitchen</p>
                     <div class="menu-item-footer">
-                        <span class="price">R145</span>
+                        <span class="price">R75</span>
                         <span class="dietary-info">
-                            <i class="fas fa-fish" title="Seafood"></i>
+                            <i class="fas fa-drumstick-bite" title="Meat"></i>
                         </span>
                     </div>
                 </div>
@@ -44,13 +40,13 @@
 
             <div class="menu-item" data-category="starters">
                 <div class="menu-item-image">
-                    <img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Bruschetta Trio">
+                    <img src="https://images.unsplash.com/photo-1547592166-23ac45744acd?auto=format&fit=crop&w=800&q=80" alt="Butternut soup">
                 </div>
                 <div class="menu-item-content">
-                    <h3>Bruschetta Trio</h3>
-                    <p>Three varieties: classic tomato, mushroom & truffle, and avocado</p>
+                    <h3>Butternut and amasi soup</h3>
+                    <p>Roasted butternut, a swirl of amasi, and toasted pumpkin seeds</p>
                     <div class="menu-item-footer">
-                        <span class="price">R95</span>
+                        <span class="price">R70</span>
                         <span class="dietary-info">
                             <i class="fas fa-leaf" title="Vegetarian"></i>
                         </span>
@@ -58,16 +54,15 @@
                 </div>
             </div>
 
-            <!-- Main Courses -->
-            <div class="menu-item" data-category="mains">
+            <div class="menu-item" data-category="starters">
                 <div class="menu-item-image">
-                    <img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Grilled Ribeye">
+                    <img src="https://images.unsplash.com/photo-1432139555190-58524dae6a55?auto=format&fit=crop&w=800&q=80" alt="A hot pan of peri-peri chicken livers">
                 </div>
                 <div class="menu-item-content">
-                    <h3>Grilled Ribeye Steak</h3>
-                    <p>Premium 300g ribeye, grilled to perfection with roasted vegetables</p>
+                    <h3>Peri-peri chicken livers</h3>
+                    <p>Pan livers in a hot sauce, with bread for the bowl. Tell us if you want it milder</p>
                     <div class="menu-item-footer">
-                        <span class="price">R285</span>
+                        <span class="price">R85</span>
                         <span class="dietary-info">
                             <i class="fas fa-drumstick-bite" title="Meat"></i>
                         </span>
@@ -77,15 +72,15 @@
 
             <div class="menu-item" data-category="mains">
                 <div class="menu-item-image">
-                    <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ca4b?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Pan-seared Salmon">
+                    <img src="https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?auto=format&fit=crop&w=800&q=80" alt="Slow-braised oxtail">
                 </div>
                 <div class="menu-item-content">
-                    <h3>Pan-Seared Salmon</h3>
-                    <p>Atlantic salmon with herb crust, served on quinoa pilaf</p>
+                    <h3>Slow oxtail</h3>
+                    <p>Eight hours on the stove, with pap and spinach. The Sunday plate</p>
                     <div class="menu-item-footer">
-                        <span class="price">R235</span>
+                        <span class="price">R195</span>
                         <span class="dietary-info">
-                            <i class="fas fa-fish" title="Seafood"></i>
+                            <i class="fas fa-drumstick-bite" title="Meat"></i>
                         </span>
                     </div>
                 </div>
@@ -93,30 +88,61 @@
 
             <div class="menu-item" data-category="mains">
                 <div class="menu-item-image">
-                    <img src="https://images.unsplash.com/photo-1555949258-eb67b1ef0ceb?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Mushroom Risotto">
+                    <img src="https://images.unsplash.com/photo-1598103442097-8b74394b95c6?auto=format&fit=crop&w=800&q=80" alt="Peri-peri roast chicken">
                 </div>
                 <div class="menu-item-content">
-                    <h3>Wild Mushroom Risotto</h3>
-                    <p>Creamy arborio rice with mixed wild mushrooms and truffle oil</p>
+                    <h3>Peri-peri half chicken</h3>
+                    <p>Flame-grilled, with chips and a salad that can stand up to the sauce</p>
                     <div class="menu-item-footer">
-                        <span class="price">R185</span>
+                        <span class="price">R165</span>
                         <span class="dietary-info">
-                            <i class="fas fa-leaf" title="Vegetarian"></i>
+                            <i class="fas fa-drumstick-bite" title="Meat"></i>
                         </span>
                     </div>
                 </div>
             </div>
 
-            <!-- Desserts -->
+            <div class="menu-item" data-category="mains">
+                <div class="menu-item-image">
+                    <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=800&q=80" alt="Bobotie with yellow rice">
+                </div>
+                <div class="menu-item-content">
+                    <h3>Bobotie</h3>
+                    <p>Spiced mince under an egg custard, yellow rice, and house chutney</p>
+                    <div class="menu-item-footer">
+                        <span class="price">R155</span>
+                        <span class="dietary-info">
+                            <i class="fas fa-drumstick-bite" title="Meat"></i>
+                        </span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-item" data-category="mains">
+                <div class="menu-item-image">
+                    <img src="https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?auto=format&fit=crop&w=800&q=80" alt="Grilled line fish">
+                </div>
+                <div class="menu-item-content">
+                    <h3>Line fish and chakalaka</h3>
+                    <p>Grilled fish, lemon, sweet potato, and a warm chakalaka</p>
+                    <div class="menu-item-footer">
+                        <span class="price">R175</span>
+                        <span class="dietary-info">
+                            <i class="fas fa-fish" title="Seafood"></i>
+                        </span>
+                    </div>
+                </div>
+            </div>
+
             <div class="menu-item" data-category="desserts">
                 <div class="menu-item-image">
-                    <img src="https://images.unsplash.com/photo-1586511925558-a4c6376fe65f?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Chocolate Lava Cake">
+                    <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=800&q=80" alt="Warm malva pudding">
                 </div>
                 <div class="menu-item-content">
-                    <h3>Chocolate Lava Cake</h3>
-                    <p>Warm chocolate cake with molten center, vanilla ice cream</p>
+                    <h3>Malva pudding</h3>
+                    <p>Warm sponge, apricot glaze, and custard poured at the table</p>
                     <div class="menu-item-footer">
-                        <span class="price">R85</span>
+                        <span class="price">R70</span>
                         <span class="dietary-info">
                             <i class="fas fa-leaf" title="Vegetarian"></i>
                         </span>
@@ -126,13 +152,13 @@
 
             <div class="menu-item" data-category="desserts">
                 <div class="menu-item-image">
-                    <img src="https://images.unsplash.com/photo-1567306301408-9b74779a11af?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Tiramisu">
+                    <img src="https://images.unsplash.com/photo-1464305795204-6f5bbfc7fb81?auto=format&fit=crop&w=800&q=80" alt="Milk tart">
                 </div>
                 <div class="menu-item-content">
-                    <h3>Classic Tiramisu</h3>
-                    <p>Traditional Italian dessert with coffee-soaked ladyfingers</p>
+                    <h3>Milk tart</h3>
+                    <p>Cinnamon crust, a set custard, and a slice cut to share or not</p>
                     <div class="menu-item-footer">
-                        <span class="price">R75</span>
+                        <span class="price">R60</span>
                         <span class="dietary-info">
                             <i class="fas fa-leaf" title="Vegetarian"></i>
                         </span>
@@ -140,16 +166,15 @@
                 </div>
             </div>
 
-            <!-- Beverages -->
             <div class="menu-item" data-category="drinks">
                 <div class="menu-item-image">
-                    <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="House Wine">
+                    <img src="https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?auto=format&fit=crop&w=800&q=80" alt="A glass of red wine">
                 </div>
                 <div class="menu-item-content">
-                    <h3>House Red Wine</h3>
-                    <p>Carefully selected South African Cabernet Sauvignon</p>
+                    <h3>House red</h3>
+                    <p>A Stellenbosch cabernet chosen to sit with the oxtail</p>
                     <div class="menu-item-footer">
-                        <span class="price">R45/glass</span>
+                        <span class="price">R48/glass</span>
                         <span class="dietary-info">
                             <i class="fas fa-wine-glass" title="Alcoholic"></i>
                         </span>
@@ -159,29 +184,44 @@
 
             <div class="menu-item" data-category="drinks">
                 <div class="menu-item-image">
-                    <img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Specialty Coffee">
+                    <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=800&q=80" alt="Rooibos served as coffee">
                 </div>
                 <div class="menu-item-content">
-                    <h3>Ona's Signature Coffee</h3>
-                    <p>Single-origin Ethiopian beans, expertly roasted</p>
+                    <h3>Rooibos cappuccino</h3>
+                    <p>Cedarberg rooibos, steamed milk, and a cinnamon finish</p>
                     <div class="menu-item-footer">
                         <span class="price">R35</span>
                         <span class="dietary-info">
-                            <i class="fas fa-coffee" title="Hot Beverage"></i>
+                            <i class="fas fa-mug-hot" title="Hot drink"></i>
+                        </span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-item" data-category="drinks">
+                <div class="menu-item-image">
+                    <img src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?auto=format&fit=crop&w=800&q=80" alt="A glass of ginger beer">
+                </div>
+                <div class="menu-item-content">
+                    <h3>House ginger beer</h3>
+                    <p>Fresh ginger, lemon, and enough heat to wake the table up</p>
+                    <div class="menu-item-footer">
+                        <span class="price">R38</span>
+                        <span class="dietary-info">
+                            <i class="fas fa-lemon" title="Cold drink"></i>
                         </span>
                     </div>
                 </div>
             </div>
         </div>
 
-        <!-- Chef's Special -->
         <div class="chefs-special">
             <div class="special-content">
-                <h2>Chef's Special</h2>
-                <p>Ask your server about today's specially crafted dish featuring seasonal ingredients and innovative techniques.</p>
+                <h2>Pot of the day</h2>
+                <p>Ask what went on the stove this morning. It follows the market, it is not on the printed card, and it is usually the right order.</p>
                 <div class="special-note">
                     <i class="fas fa-star"></i>
-                    <span>Changes daily based on market availability</span>
+                    <span>Written up daily, served until the pot is finished</span>
                 </div>
             </div>
         </div>
