@@ -1,13 +1,14 @@
 {% extends "base.html" %}
 
-{% block title %}Book a Table - Ona's Kitchen{% endblock %}
+{% block title %}Book a Table — Mama's Kitchen{% endblock %}
 
 {% block content %}
 <!-- Booking Header -->
 <section class="page-header">
     <div class="container">
-        <h1>Reserve Your Table</h1>
-        <p>Secure your spot for an unforgettable dining experience</p>
+        <p class="section-kicker">Reservations</p>
+        <h1>Hold a table</h1>
+        <p>Tell us the day and the headcount. We confirm by email the same day, and we hold the table for fifteen minutes.</p>
     </div>
 </section>
 
@@ -18,7 +19,7 @@
             <div class="booking-form-wrapper">
                 <div class="booking-form-header">
                     <h2>Make a Reservation</h2>
-                    <p>Please fill in the details below and we'll confirm your booking shortly.</p>
+                    <p>Sunday lunch fills first. Weekday evenings are easier.</p>
                 </div>
                 
                 <form class="booking-form" method="POST" id="bookingForm">
@@ -51,6 +52,10 @@
                             <label for="time">Preferred Time *</label>
                             <select id="time" name="time" required>
                                 <option value="">Select time</option>
+                                <option value="12:00">12:00 PM</option>
+                                <option value="12:30">12:30 PM</option>
+                                <option value="13:00">1:00 PM</option>
+                                <option value="13:30">1:30 PM</option>
                                 <option value="17:00">5:00 PM</option>
                                 <option value="17:30">5:30 PM</option>
                                 <option value="18:00">6:00 PM</option>
@@ -124,16 +129,20 @@
                     <h3>Opening Hours</h3>
                     <div class="hours-list">
                         <div class="hours-item">
-                            <span>Monday - Thursday</span>
-                            <span>5:00 PM - 10:00 PM</span>
+                            <span>Monday</span>
+                            <span>Closed</span>
+                        </div>
+                        <div class="hours-item">
+                            <span>Tuesday - Thursday</span>
+                            <span>12:00 PM - 9:30 PM</span>
                         </div>
                         <div class="hours-item">
                             <span>Friday - Saturday</span>
-                            <span>5:00 PM - 11:00 PM</span>
+                            <span>12:00 PM - 10:30 PM</span>
                         </div>
                         <div class="hours-item">
-                            <span>Sunday</span>
-                            <span>4:00 PM - 9:00 PM</span>
+                            <span>Sunday lunch</span>
+                            <span>11:00 AM - 4:00 PM</span>
                         </div>
                     </div>
                 </div>
@@ -158,8 +167,8 @@
                     <h3>Need Help?</h3>
                     <p>For immediate assistance or special arrangements, please call us:</p>
                     <div class="contact-info">
-                        <p><strong>+27 123 456 789</strong></p>
-                        <p>Available daily 4:00 PM - 10:00 PM</p>
+                        <p><strong>+27 11 482 4410</strong></p>
+                        <p>Tuesday to Sunday, from 11:00 AM</p>
                     </div>
                 </div>
             </div>
@@ -180,10 +189,10 @@
                     <i class="fas fa-star"></i>
                     <i class="fas fa-star"></i>
                 </div>
-                <p>"Absolutely incredible dining experience! The atmosphere is perfect for special occasions."</p>
+                <p>"We booked the long table for a birthday. Nobody rushed the sitting, and the oxtail is the reason we are back this Sunday."</p>
                 <div class="testimonial-author">
                     <strong>Sarah M.</strong>
-                    <span>Anniversary Dinner</span>
+                    <span>Sunday lunch</span>
                 </div>
             </div>
             <div class="testimonial-card">
@@ -194,10 +203,10 @@
                     <i class="fas fa-star"></i>
                     <i class="fas fa-star"></i>
                 </div>
-                <p>"The food quality and service exceeded all expectations. Will definitely be returning!"</p>
+                <p>"Quiet enough for a client lunch, and the staff knew the menu without making a performance of it. We will use the room again."</p>
                 <div class="testimonial-author">
                     <strong>David L.</strong>
-                    <span>Business Dinner</span>
+                    <span>Weekday lunch</span>
                 </div>
             </div>
             <div class="testimonial-card">
@@ -208,10 +217,10 @@
                     <i class="fas fa-star"></i>
                     <i class="fas fa-star"></i>
                 </div>
-                <p>"Ona's Kitchen never disappoints. The chef's special was phenomenal!"</p>
+                <p>"I come for the bobotie and stay for whatever is written on the board. It changes, and it is usually the right call."</p>
                 <div class="testimonial-author">
                     <strong>Maria K.</strong>
-                    <span>Regular Guest</span>
+                    <span>Regular guest</span>
                 </div>
             </div>
         </div>
